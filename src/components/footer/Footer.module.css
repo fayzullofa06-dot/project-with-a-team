@@ -1,0 +1,126 @@
+footer {
+    padding: 10rem 15rem 4.89rem 15rem;
+    background: #090E23;
+
+    .ftrTop {
+        display: flex;
+        gap: 6rem;
+        align-items: start;
+        justify-content: space-between;
+        border-bottom: .1rem dashed #fff;
+        padding-bottom: 8rem;
+    }
+
+
+    .ftrLogo {
+        color: #fff;
+        font-size: 4.8rem;
+        font-weight: 700;
+        line-height: 130%;
+        text-transform: uppercase;
+        font-family: var(--SpaceGrotesk);
+    }
+
+    .ftrDesc {
+        font-size: 1.8rem;
+        line-height: 150%;
+        font-weight: 400;
+        font-family: var(--roboto);
+        color: #fff;
+    }
+
+    .ftrTitle {
+        font-size: 2.5rem;
+        line-height: 130%;
+        font-weight: 700;
+        text-transform: uppercase;
+        font-family: var(--SpaceGrotesk);
+        color: #fff;
+    }
+
+    .navigation {
+
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+
+        li {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+        a {
+            font-size: 1.8rem;
+            line-height: 140%;
+            font-family: var(--roboto);
+            font-weight: 400;
+            color: #fff;
+
+            &:hover {
+                color: var(--btn);
+            }
+        }
+    }
+
+    .box {
+        width: 21.3rem;
+        height: 12.4rem;
+        background: #121D50;
+        border-radius: .4rem;
+        margin-top: 2rem;
+    }
+
+    .ftrForm {
+        display: flex;
+        flex-direction: column;
+
+        input {
+            padding: 2rem;
+            font-size: 1.2rem;
+            line-height: 140%;
+            outline: none;
+            width: 29.6rem;
+            margin-top: 2rem;
+            font-weight: 400;
+            font-family: var(--roboto);
+            border-radius: .8rem;
+        }
+        button {
+            margin-top: 1.4rem;
+            padding: 1.7rem 6.65rem;
+            border-color: var(--btn);
+            font-size: 1.8rem;
+            line-height: 100%;
+            font-weight: 500;
+            color: #fff;
+            background: var(--btn);
+            text-transform: uppercase;
+            font-family: var(--SpaceGrotesk);
+            width: 29.6rem;
+            border-radius: .8rem;
+
+            &:hover {
+                background-color: transparent;
+                color: var(--btn);
+            }
+        }
+
+    }
+
+    .ftrBottom {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 4.714rem;
+
+        .text {
+            font-size: 1.8rem;
+            line-height: 100%;
+            text-transform: uppercase;
+            font-weight: 500;
+            font-family: var(--SpaceGrotesk);
+            color: #fff;
+        }
+    }
+
+}

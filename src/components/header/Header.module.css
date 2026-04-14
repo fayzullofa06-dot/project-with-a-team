@@ -1,0 +1,99 @@
+header {
+    display: flex;
+    flex-direction: column;
+    
+
+    .hdTop {
+        width: 100%;
+         padding: 2.6rem 15rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .hdContact {
+            display: flex;
+            align-items: center;
+            gap: 3.2rem;
+        }
+
+
+        .email {
+            font-size: 1.6rem;
+            color: #090E23;
+            line-height: 100%;
+            letter-spacing: 6.5%;
+            text-transform: uppercase;
+            font-weight: 500;
+        }
+
+        .phNumber {
+            font-size: 1.6rem;
+            color: #090E23;
+            line-height: 100%;
+            letter-spacing: 6.5%;
+            text-transform: uppercase;
+            font-weight: 500;
+        }
+
+        .hdBtn {
+            font-size: 1.8rem;
+            line-height: 100%;
+            text-transform: uppercase;
+            letter-spacing: 9.5%;
+            padding: 1.7rem 5.3rem;
+            border-radius: .8rem;
+            border-color: var(--btn);
+            background: var(--btn);
+            color: #fff;
+        }
+
+        .hdBtn:hover {
+            background: transparent;
+            color: var(--btn);
+        }
+    }
+
+    .hdBottom {
+        position: sticky;
+        top: 0;
+        z-index: 11;
+        width: 100%;
+        background: var(--theme);
+        color: #fff;
+        padding: 2.6rem 15rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .hdLogo {
+            font-size: 3.2rem;
+            font-weight: 700;
+            line-height: 130%;
+            text-transform: uppercase;
+            font-family: var(--SpaceGrotesk);
+        }
+
+        ul {
+            display: flex;
+            align-items: center;
+            gap: 2.4rem;
+
+            a{
+                font-size: 1.4rem;
+                line-height: 100%;
+                font-weight: 500;
+                text-transform: uppercase;
+                letter-spacing: 9.5%;
+                color: #fff;
+            }
+
+            a:hover {
+                color: var(--btn);
+            }
+
+            a.active {
+                color: var(--btn);
+            }
+        }
+    }
+}
